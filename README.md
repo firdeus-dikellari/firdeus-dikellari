@@ -27,7 +27,7 @@
 name:      Firdeus Dikellari
 handle:    DK725
 role:      Security Engineer @ Canadian Institute of Technology · Final-year Computer Engineering student (grad 2027)
-focus:     [offensive security, UAV / MAVLink security, hardware hacking, blue-team automation]
+focus:     [offensive security, UAV / MAVLink security, hardware hacking]
 ```
 
 Security engineer at the Canadian Institute of Technology, where I design and run the institution's security architecture across identity, network access control, perimeter defence and detection. My research focuses on attacks against the MAVLink protocol and ArduPilot-based flight stacks, which I teach through hands-on workshops at security conferences.
