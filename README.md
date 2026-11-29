@@ -26,7 +26,7 @@
 ```yaml
 name:      Firdeus Dikellari
 handle:    DK725
-role:      Security Engineer @ Canadian Institute of Technology · Final-year Computer Engineering student (grad 2027)
+role:      Security Engineer @ Canadian Institute of Technology
 focus:     [offensive security, UAV / MAVLink security, hardware hacking]
 ```
 
